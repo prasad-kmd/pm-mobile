@@ -34,8 +34,8 @@ local.properties
 .externalNativeBuild/
 .cxx/
 
-# Google Services
-google-services.json
+# Google Services (placeholder for CI - replace with real file from Firebase console)
+# google-services.json
 
 # other
 /.env/

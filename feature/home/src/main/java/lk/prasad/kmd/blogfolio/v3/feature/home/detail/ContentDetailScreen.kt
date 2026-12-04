@@ -86,7 +86,7 @@ fun ContentDetailScreen(
                             val shareIntent = Intent(Intent.ACTION_SEND).apply {
                                 type = "text/plain"
                                 putExtra(Intent.EXTRA_SUBJECT, item.title)
-                                putExtra(Intent.EXTRA_TEXT, "${item.title}\n\n${item.description}\n\nRead more: https://prasad-kmd.github.io/PM-Web_V3/${contentType.name.lowercase()}/${item.slug}")
+                                putExtra(Intent.EXTRA_TEXT, "${item.title}\n\n${item.description}\n\nRead more: https://prasad-madhuranga.vercel.app/${contentType.name.lowercase()}/${item.slug}")
                             }
                             context.startActivity(Intent.createChooser(shareIntent, "Share via"))
                         }) {

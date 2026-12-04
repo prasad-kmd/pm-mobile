@@ -7,6 +7,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 /**
+ * Outfit font family — uses system sans-serif as fallback
+ * since the variable font would need to be bundled as a resource.
+ */
+val OutfitFontFamily = FontFamily.Default
+
+/**
  * Typography tokens using the Outfit font (same as the website).
  * Falls back to system default sans-serif if Outfit is unavailable.
  *
@@ -122,9 +128,3 @@ val PMTypography = Typography(
         letterSpacing = 0.5.sp
     )
 )
-
-/**
- * Outfit font family — uses system sans-serif as fallback
- * since the variable font would need to be bundled as a resource.
- */
-val OutfitFontFamily = FontFamily.Default

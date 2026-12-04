@@ -24,7 +24,7 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 object NetworkModule {
 
-    private const val BASE_URL = "https://prasad-kmd.github.io/PM-Web_V3/"
+    private const val BASE_URL = "https://prasad-madhuranga.vercel.app/"
     private const val TIMEOUT_SECONDS = 30L
 
     @Provides

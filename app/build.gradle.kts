@@ -22,7 +22,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Default website base URL — can be overridden in local.properties
-        buildConfigField("String", "WEBSITE_BASE_URL", "\"https://prasad-kmd.github.io/PM-Web_V3/\"")
+        buildConfigField("String", "WEBSITE_BASE_URL", "\"https://prasad-madhuranga.vercel.app/\"")
     }
 
     // Signing configuration for release builds (supports CI/CD)
@@ -60,7 +60,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            buildConfigField("String", "WEBSITE_BASE_URL", "\"https://prasad-kmd.github.io/PM-Web_V3/\"")
+            buildConfigField("String", "WEBSITE_BASE_URL", "\"https://prasad-madhuranga.vercel.app/\"")
             
             // Apply signing config if available
             val keystoreFile = project.findProperty("KEYSTORE_FILE") as String?

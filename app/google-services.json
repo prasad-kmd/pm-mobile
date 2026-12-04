@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1000638429580",
+    "firebase_url": "https://pm-blogfolio-db-default-rtdb.firebaseio.com",
+    "project_id": "pm-blogfolio-db",
+    "storage_bucket": "pm-blogfolio-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000638429580:android:2d687e5274417996573ea9",
+        "android_client_info": {
+          "package_name": "lk.prasad.kmd.blogfolio.v3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYYcIcs8nhB7zs0gUbSzGlwaIf-qTeLbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
