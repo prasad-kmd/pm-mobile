@@ -36,3 +36,6 @@ local.properties
 
 # Google Services
 google-services.json
+
+# other
+/.env/
