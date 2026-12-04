@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  App icon foreground — derived from the website's favicon SVG.
+  "Pm" monogram in light color (#FAFAFA) on transparent background.
+  Sized within the 108dp adaptive icon safe zone.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- "P" letter - main body -->
+    <path
+        android:fillColor="#FAFAFA"
+        android:pathData="M16,46V18h12.2c8.2,0,13.8,4.5,13.8,12.1c0,7.5,-5.6,12,-13.8,12H23v4h-7ZM23,36h5.1c4.2,0,6.8,-2.1,6.8,-5.9c0,-3.9,-2.6,-6.1,-6.8,-6.1H23v12Z"/>
+
+    <!-- "m" letter - vertical bar -->
+    <path
+        android:fillColor="#FAFAFA"
+        android:fillAlpha="0.72"
+        android:pathData="M41,46V18h7v28h-7Z"/>
+</vector>
