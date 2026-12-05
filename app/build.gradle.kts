@@ -50,7 +50,6 @@ android {
     buildTypes {
         debug {
             isMinifyEnabled = false
-            applicationIdSuffix = ".debug"
             buildConfigField("String", "WEBSITE_BASE_URL", "\"http://10.0.2.2:3000\"")
         }
         release {
