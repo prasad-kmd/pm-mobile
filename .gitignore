@@ -35,7 +35,7 @@ local.properties
 .cxx/
 
 # Google Services (placeholder for CI - replace with real file from Firebase console)
-# google-services.json
+google-services.json
 
 # other
 /.env/
